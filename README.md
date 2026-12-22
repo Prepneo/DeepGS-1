@@ -6,5 +6,5 @@ DeepGS-1 is Prepneo's foundation model for physical truth. It takes in a physica
 
 - Hugging Face model card: https://huggingface.co/prepneo/DeepGS-1
 - Companion benchmark: https://github.com/Prepneo/PhysInteract-1000
-- Website: https://prepneo.com
+- Website: https://prepneo.c0m
 - Research: https://prepneo.research
